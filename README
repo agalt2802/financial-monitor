@@ -1,0 +1,41 @@
+# Piattaforma di Monitoraggio e Analisi Finanziaria Real-Time
+
+## Descrizione
+Una piattaforma web che acquisisce dati finanziari in tempo reale da API esterne, li elabora per fornire analisi e visualizzazioni interattive, e invia alert personalizzati in base a criteri configurabili dagli utenti.
+
+## Caratteristiche Principali
+- Integrazione con API finanziarie esterne (es. Yahoo Finance, Alpha Vantage)
+- Elaborazione e normalizzazione dati, calcolo indicatori tecnici (medie mobili, RSI, volatilità)
+- API REST per fornire dati storici e in tempo reale al frontend
+- Sistema di alert configurabile (es. soglie prezzo, variazioni percentuali)
+- Pannello di controllo frontend con dashboard interattive e grafici dinamici
+- Autenticazione sicura via JWT
+- Testing completo backend (JUnit) e frontend (Jest + React Testing Library)
+- Integrazione con SonarQube per controllo qualità codice e coverage
+- Pipeline CI/CD automatizzata per build, test e deploy
+
+## Architettura Tecnologica
+- Backend: Java Spring Boot, PostgreSQL, API REST
+- Frontend: React con Next.js, libreria grafici (Recharts, D3, Chart.js)
+- Sicurezza: JWT per autenticazione
+- DevOps: SonarQube, GitHub Actions/GitLab CI per automazione pipeline
+
+## Possibili Estensioni Future
+- Intelligenza artificiale base per previsioni finanziarie (es. regressione lineare)
+- Supporto multiutente con salvataggio preferenze personali
+- Notifiche push real-time via WebSocket o integrazione email/SMS
+
+## Come Usare
+1. Clonare il repository
+2. Configurare le API keys per i dati finanziari nel backend
+3. Avviare backend Spring Boot (`./mvnw spring-boot:run`)
+4. Avviare frontend Next.js (`npm run dev` o `yarn dev`)
+5. Accedere a http://localhost:3000 per la dashboard
+
+## Testing
+- Backend: `./mvnw test`
+- Frontend: `npm test` o `yarn test`
+
+---
+
+Questo progetto mette in mostra competenze avanzate di integrazione dati, sviluppo full-stack moderno, testing automatizzato e DevOps, ideale per un portfolio professionale.
